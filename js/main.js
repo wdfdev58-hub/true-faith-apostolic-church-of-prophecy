@@ -1,5 +1,5 @@
-/* Revival Fire Ministry — motion & the living ember field.
-   Signature element: canvas embers rising through the Kalahari night,
+/* True Faith Apostolic Church of Prophecy — motion & the rising light field.
+   Signature element: canvas sparks drifting upward in royal blue and gold,
    with a GSAP-orchestrated hero and scroll-triggered reveals. */
 
 (() => {
@@ -38,7 +38,7 @@
       this.embers = Array.from({ length: this.count }, () => this.spawn(true));
     }
     spawn(initial = false) {
-      const palette = ['#3B6EF5', '#F5C542', '#1E3A8F', '#9DC0FF'];
+      const palette = ['#1C69E3', '#DDB049', '#0D2C99', '#8FAEEF'];
       return {
         x: Math.random() * this.w,
         y: initial ? Math.random() * this.h : this.h + 10,
@@ -131,7 +131,7 @@
   // Ignite intro → hero
   const intro = document.getElementById('intro');
   const tl = gsap.timeline();
-  tl.to('.intro-spark', { boxShadow: '0 0 60px 24px rgba(59,110,245,0.9)', scale: 3, duration: 0.7, ease: 'power2.out' })
+  tl.to('.intro-spark', { boxShadow: '0 0 60px 24px rgba(28,105,227,0.9)', scale: 3, duration: 0.7, ease: 'power2.out' })
     .to('#intro', { autoAlpha: 0, duration: 0.6, ease: 'power2.inOut', onComplete: () => intro && (intro.style.display = 'none') }, '+=0.15')
     // Hero headline: rise + fade, line by line
     .from('.hero-title .line', { yPercent: 115, opacity: 0, duration: 1, ease: 'power4.out', stagger: 0.12 }, '-=0.3')
